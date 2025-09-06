@@ -1,0 +1,23 @@
+{
+  "name": "claude-code-windows-client",
+  "version": "1.0.0",
+  "description": "Windows client for Claude Code bridge server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["claude-code", "windows", "bridge", "client"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "commander": "^11.1.0"
+  },
+  "bin": {
+    "claude-code-windows-client": "./index.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
